@@ -9,7 +9,7 @@
 * [[Convert to LaTeX|getting-started/LaTeX]]
 
 ##### Features
-* [[Markdown|features/markdown]]
+* [[Markdown|markdown]]
 * [[Stylesheet|features/stylesheet]]
 * [[Images|features/images]]
 * [[Metadata|features/metadata]]
